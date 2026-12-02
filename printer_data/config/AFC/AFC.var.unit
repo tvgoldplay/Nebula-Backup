@@ -88,7 +88,7 @@
             "weight": 698.4284615785389,
             "extruder_temp": 220,
             "bed_temp": 60,
-            "runout_lane": "lane4",
+            "runout_lane": null,
             "filament_status": "Ready",
             "filament_status_led": "#00cc00",
             "status": "Loaded",
