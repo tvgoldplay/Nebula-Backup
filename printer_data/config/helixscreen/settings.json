@@ -82,20 +82,6 @@
         "window": 1
       },
       {
-        "heating": 54,
-        "phases": {
-          "BED_MESH": 10,
-          "CLEANING": 93,
-          "HOMING": 30,
-          "PURGING": 21,
-          "Z_TILT": 11
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795733210,
-        "total": 626,
-        "window": 1
-      },
-      {
         "heating": 47,
         "phases": {
           "BED_MESH": 19,
@@ -249,14 +235,26 @@
         "timestamp": 1796422332,
         "total": 1052,
         "window": 1
+      },
+      {
+        "heating": 87,
+        "phases": {
+          "BED_MESH": 13,
+          "CLEANING": 61,
+          "Z_TILT": 14
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796424710,
+        "total": 263,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Part Cooling Duct - PPS-GF_0.2mm_ASA_ZeroG M1.1 Hydra 370_1h0m.gcode\",\"job_id\":\"000009\",\"object_height\":62.45,\"start_time\":1796421280.8054683}",
-        "outlines": "{\"filename\":\"Part Cooling Duct - PPS-GF_0.2mm_ASA_ZeroG M1.1 Hydra 370_1h0m.gcode\",\"objects\":[[[160.4,189.1],[160.4,178.6],[161.3,173.1],[161.5,172.4],[207.1,172.4],[208.5,172.4],[208.6,172.7],[209.6,178.6],[209.6,189.5],[209.5,190.5],[209.0,191.7],[208.4,192.8],[207.5,193.7],[195.4,204.1],[194.8,204.5],[194.1,204.6],[175.9,204.6],[175.2,204.5],[174.6,204.1],[162.2,193.4],[161.4,192.5],[160.8,191.4],[160.5,190.2],[160.4,189.1]]]}"
+        "last_occupied": "{\"filename\":\"Goldys-Duct_0.2mm_ASA_ZeroG M1.1 Hydra 370_1h1m.gcode\",\"job_id\":\"00000A\",\"object_height\":62.65,\"start_time\":1796424447.0161986}",
+        "outlines": "{\"filename\":\"Goldys-Duct_0.2mm_ASA_ZeroG M1.1 Hydra 370_1h1m.gcode\",\"objects\":[[[160.4,196.1],[160.4,185.6],[161.3,180.5],[161.6,179.8],[163.2,179.6],[206.9,179.6],[208.4,179.8],[208.6,180.1],[209.6,185.6],[209.6,196.4],[209.5,197.5],[209.1,198.5],[208.4,199.7],[207.6,200.6],[195.4,211.3],[194.8,211.7],[194.1,211.8],[175.9,211.8],[175.2,211.7],[174.6,211.3],[162.1,200.3],[161.3,199.3],[160.8,198.2],[160.4,196.1]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -365,20 +363,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 47.63027777766082
+            "used_h": 48.64333333320682
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 47.63027777766082
+            "used_h": 48.64333333320682
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 47.63027777766082
+            "used_h": 48.64333333320682
           }
         },
-        "total_h": 47.63027777766082
+        "total_h": 48.64333333320682
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -497,7 +495,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.4388194680213928
+        "heat_rate": 0.44336673617362976
       },
       "heater_bed": {
         "heat_rate": 2.09728741645813
