@@ -82,20 +82,6 @@
         "window": 1
       },
       {
-        "heating": 30,
-        "phases": {
-          "BED_MESH": 21,
-          "CLEANING": 62,
-          "HOMING": 30,
-          "PURGING": 56,
-          "Z_TILT": 11
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795796963,
-        "total": 639,
-        "window": 1
-      },
-      {
         "heating": 17,
         "phases": {
           "BED_MESH": 35,
@@ -247,13 +233,25 @@
         "timestamp": 1796511715,
         "total": 275,
         "window": 1
+      },
+      {
+        "heating": 37,
+        "phases": {
+          "BED_MESH": 13,
+          "CLEANING": 72,
+          "Z_TILT": 14
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796513544,
+        "total": 270,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Goldys-Duct-v6-Connected-Tabs-Inlet-Down_PLA_45m59s.gcode\",\"job_id\":\"000010\",\"object_height\":62.4,\"start_time\":1796511439.96191}",
+        "last_occupied": "{\"filename\":\"Goldys-Duct-v6-Connected-Tabs-Inlet-Down_PLA_45m59s.gcode\",\"job_id\":\"000011\",\"object_height\":62.4,\"start_time\":1796513273.8755798}",
         "outlines": "{\"filename\":\"Goldys-Duct-v6-Connected-Tabs-Inlet-Down_PLA_45m59s.gcode\",\"objects\":[[[160.4,189.2],[160.4,178.7],[161.3,173.0],[161.5,172.4],[208.5,172.4],[208.6,172.7],[209.6,178.7],[209.6,189.5],[209.5,190.6],[209.0,191.8],[208.4,192.9],[207.5,193.8],[195.4,204.1],[194.8,204.5],[194.1,204.6],[175.9,204.6],[175.2,204.5],[174.6,204.1],[162.2,193.5],[161.4,192.5],[160.8,191.4],[160.5,190.3],[160.4,189.2]]]}"
       },
       "default_macros": {
@@ -363,20 +361,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 52.478888888726196
+            "used_h": 53.246944444274504
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 52.478888888726196
+            "used_h": 53.246944444274504
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 52.478888888726196
+            "used_h": 53.246944444274504
           }
         },
-        "total_h": 52.478888888726196
+        "total_h": 53.246944444274504
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -495,10 +493,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.43514031171798706
+        "heat_rate": 0.45563456416130066
       },
       "heater_bed": {
-        "heat_rate": 2.3125345706939697
+        "heat_rate": 3.276538133621216
       }
     }
   },
