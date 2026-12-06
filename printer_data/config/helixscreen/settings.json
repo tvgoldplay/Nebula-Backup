@@ -251,8 +251,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Goldys-Duct-v6-Connected-Tabs-Inlet-Down_PLA_45m59s.gcode\",\"job_id\":\"000011\",\"object_height\":62.4,\"start_time\":1796513273.8755798}",
-        "outlines": "{\"filename\":\"Goldys-Duct-v6-Connected-Tabs-Inlet-Down_PLA_45m59s.gcode\",\"objects\":[[[160.4,189.2],[160.4,178.7],[161.3,173.0],[161.5,172.4],[208.5,172.4],[208.6,172.7],[209.6,178.7],[209.6,189.5],[209.5,190.6],[209.0,191.8],[208.4,192.9],[207.5,193.8],[195.4,204.1],[194.8,204.5],[194.1,204.6],[175.9,204.6],[175.2,204.5],[174.6,204.1],[162.2,193.5],[161.4,192.5],[160.8,191.4],[160.5,190.3],[160.4,189.2]]]}"
+        "last_occupied": "{\"filename\":\"Original VZ Inlet - with Magneto_0.2mm_ASA_ZeroG M1.1 Hydra 370_40m39s.gcode\",\"job_id\":\"000012\",\"object_height\":62.25,\"start_time\":1796589962.717328}",
+        "outlines": "{\"filename\":\"Original VZ Inlet - with Magneto_0.2mm_ASA_ZeroG M1.1 Hydra 370_40m39s.gcode\",\"objects\":[[[160.4,189.2],[160.4,178.7],[161.3,173.0],[161.5,172.4],[208.5,172.4],[208.6,172.7],[209.6,178.7],[209.6,189.5],[209.5,190.6],[209.0,191.8],[208.4,192.9],[207.5,193.8],[195.4,204.1],[194.8,204.5],[194.1,204.6],[175.9,204.6],[175.2,204.5],[174.6,204.1],[162.2,193.5],[161.4,192.5],[160.8,191.4],[160.5,190.3],[160.4,189.2]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -361,20 +361,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 53.246944444274504
+            "used_h": 53.92499999982366
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 53.246944444274504
+            "used_h": 53.92499999982366
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 53.246944444274504
+            "used_h": 53.92499999982366
           }
         },
-        "total_h": 53.246944444274504
+        "total_h": 53.92499999982366
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -496,7 +496,7 @@
         "heat_rate": 0.45563456416130066
       },
       "heater_bed": {
-        "heat_rate": 3.276538133621216
+        "heat_rate": 17.037267684936523
       }
     }
   },
