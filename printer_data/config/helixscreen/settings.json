@@ -82,18 +82,6 @@
         "window": 1
       },
       {
-        "heating": 17,
-        "phases": {
-          "BED_MESH": 35,
-          "CLEANING": 51,
-          "Z_TILT": 13
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795797609,
-        "total": 554,
-        "window": 1
-      },
-      {
         "heating": 108,
         "phases": {
           "BED_MESH": 24,
@@ -245,13 +233,25 @@
         "timestamp": 1796513544,
         "total": 270,
         "window": 1
+      },
+      {
+        "heating": 35,
+        "phases": {
+          "BED_MESH": 12,
+          "CLEANING": 49,
+          "Z_TILT": 13
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796737177,
+        "total": 234,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Original VZ Inlet - with Magneto_0.2mm_ASA_ZeroG M1.1 Hydra 370_40m39s.gcode\",\"job_id\":\"000013\",\"object_height\":62.25,\"start_time\":1796733999.6363945}",
+        "last_occupied": "{\"filename\":\"Original VZ Inlet - with Magneto_0.2mm_ASA_ZeroG M1.1 Hydra 370_40m39s.gcode\",\"job_id\":\"000014\",\"object_height\":62.25,\"start_time\":1796736943.2452033}",
         "outlines": "{\"filename\":\"Original VZ Inlet - with Magneto_0.2mm_ASA_ZeroG M1.1 Hydra 370_40m39s.gcode\",\"objects\":[[[160.4,189.2],[160.4,178.7],[161.3,173.0],[161.5,172.4],[208.5,172.4],[208.6,172.7],[209.6,178.7],[209.6,189.5],[209.5,190.6],[209.0,191.8],[208.4,192.9],[207.5,193.8],[195.4,204.1],[194.8,204.5],[194.1,204.6],[175.9,204.6],[175.2,204.5],[174.6,204.1],[162.2,193.5],[161.4,192.5],[160.8,191.4],[160.5,190.3],[160.4,189.2]]]}"
       },
       "default_macros": {
@@ -361,20 +361,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 53.9524999998234
+            "used_h": 54.240277777598465
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 53.9524999998234
+            "used_h": 54.240277777598465
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 53.9524999998234
+            "used_h": 54.240277777598465
           }
         },
-        "total_h": 53.9524999998234
+        "total_h": 54.240277777598465
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -493,10 +493,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.45563456416130066
+        "heat_rate": 0.4504609704017639
       },
       "heater_bed": {
-        "heat_rate": 6.648870944976807
+        "heat_rate": 7.083404064178467
       }
     }
   },
