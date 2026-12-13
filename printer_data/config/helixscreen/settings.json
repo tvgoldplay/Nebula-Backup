@@ -59,19 +59,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 139,
-        "phases": {
-          "BED_MESH": 32,
-          "CLEANING": 61,
-          "HOMING": 32,
-          "Z_TILT": 14
-        },
-        "temp_bucket": 1,
-        "timestamp": 1796157938,
-        "total": 657,
-        "window": 1
-      },
-      {
         "heating": 57,
         "phases": {
           "BED_MESH": 7,
@@ -248,14 +235,27 @@
         "timestamp": 1797174119,
         "total": 650,
         "window": 1
+      },
+      {
+        "heating": 136,
+        "phases": {
+          "BED_MESH": 21,
+          "CLEANING": 50,
+          "HOMING": 36,
+          "Z_TILT": 13
+        },
+        "temp_bucket": 1,
+        "timestamp": 1797188251,
+        "total": 629,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"ZeroG_astronaut_PLA_35m16s.gcode\",\"job_id\":\"00001A\",\"object_height\":75.0,\"start_time\":1797173469.1544402}",
-        "outlines": "{\"filename\":\"ZeroG_astronaut_PLA_35m16s.gcode\",\"objects\":[[[164.3,170.2],[205.7,170.2],[205.7,206.8],[164.3,206.8]]]}"
+        "last_occupied": "{\"filename\":\"Mario+Trash+Can (1)_PLA_36m3s.gcode\",\"job_id\":\"00001B\",\"object_height\":29.8,\"start_time\":1797187621.6184196}",
+        "outlines": "{\"filename\":\"Mario+Trash+Can (1)_PLA_36m3s.gcode\",\"objects\":[[[114.5,119.9],[121.0,120.8],[129.1,122.2],[129.1,131.9],[114.5,129.5],[114.5,119.9]],[[104.0,222.9],[149.6,222.9],[149.6,257.1],[104.0,257.1],[104.0,222.9]],[[260.3,136.4],[266.0,136.4],[266.0,212.4],[260.3,212.4],[260.3,136.4]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -364,20 +364,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 73.10055555543106
+            "used_h": 74.47694444434217
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 73.10055555543106
+            "used_h": 74.47694444434217
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 73.10055555543106
+            "used_h": 74.47694444434217
           }
         },
-        "total_h": 73.10055555543106
+        "total_h": 74.47694444434217
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -496,10 +496,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.44212114810943604
+        "heat_rate": 0.4449376165866852
       },
       "heater_bed": {
-        "heat_rate": 1.810541033744812
+        "heat_rate": 1.503570795059204
       }
     }
   },
