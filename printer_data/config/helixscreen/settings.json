@@ -254,7 +254,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Mario+Trash+Can (1)_PLA_36m3s.gcode\",\"job_id\":\"00001B\",\"object_height\":29.8,\"start_time\":1797187621.6184196}",
+        "last_occupied": "{\"filename\":\"Mario+Trash+Can (1)_PLA_1h33m.gcode\",\"job_id\":\"00001C\",\"object_height\":76.0,\"start_time\":1797193351.6977081}",
         "outlines": "{\"filename\":\"Mario+Trash+Can (1)_PLA_36m3s.gcode\",\"objects\":[[[114.5,119.9],[121.0,120.8],[129.1,122.2],[129.1,131.9],[114.5,129.5],[114.5,119.9]],[[104.0,222.9],[149.6,222.9],[149.6,257.1],[104.0,257.1],[104.0,222.9]],[[260.3,136.4],[266.0,136.4],[266.0,212.4],[260.3,212.4],[260.3,136.4]]]}"
       },
       "default_macros": {
@@ -322,7 +322,7 @@
             "tmc5160 stepper_x",
             "tmc5160 stepper_y"
           ],
-          "timestamp": "2026-12-13T16:10:18Z"
+          "timestamp": "2026-12-13T20:33:51Z"
         },
         "optional": []
       },
