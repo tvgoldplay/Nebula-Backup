@@ -255,7 +255,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"doctor_doom_bust_FDM_v1_PLA_10h18m.gcode\",\"job_id\":\"000023\",\"object_height\":190.0,\"start_time\":1797623505.1293218}",
+        "last_occupied": "{\"filename\":\"doctor_doom_bust_FDM_v1_PLA_10h18m.gcode\",\"job_id\":\"000024\",\"object_height\":190.0,\"start_time\":1797624292.387213}",
         "outlines": "{\"filename\":\"doctor_doom_bust_FDM_v1_PLA_10h18m.gcode\",\"objects\":[[[49.9,94.9],[320.1,94.9],[320.1,282.1],[49.9,282.1]]]}"
       },
       "default_macros": {
