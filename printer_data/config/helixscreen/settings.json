@@ -260,8 +260,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"doctor_doom_base_FDM_v1_PLA_2h28m.gcode\",\"job_id\":\"000002\",\"object_height\":135.0,\"start_time\":1797677596.202467}",
-        "outlines": "{\"filename\":\"doctor_doom_base_FDM_v1_PLA_2h28m.gcode\",\"objects\":[[[114.3,117.8],[255.7,117.8],[255.7,259.2],[114.3,259.2]]]}"
+        "last_occupied": "{\"filename\":\"doctor_doom_bust_PLA_5h26m.gcode\",\"job_id\":\"000003\",\"object_height\":149.96,\"start_time\":1797966895.7185986}",
+        "outlines": "{\"filename\":\"doctor_doom_bust_PLA_5h26m.gcode\",\"objects\":[[[90.3,128.0],[279.7,128.0],[279.7,249.0],[90.3,249.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
