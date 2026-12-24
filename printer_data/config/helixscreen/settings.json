@@ -262,8 +262,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"doctor_doom_bust_base_PLA_38m56s.gcode\",\"job_id\":\"000006\",\"object_height\":69.4,\"start_time\":1798028737.9597986}",
-        "outlines": "{\"filename\":\"doctor_doom_bust_base_PLA_38m56s.gcode\",\"objects\":[[[141.9,148.1],[228.1,148.1],[228.1,228.9],[141.9,228.9]]]}"
+        "last_occupied": "{\"filename\":\"[a]_idler_roller_x8_ASA_24m37s.gcode\",\"job_id\":\"000007\",\"object_height\":42.65,\"start_time\":1798110525.1706448}",
+        "outlines": "{\"filename\":\"[a]_idler_roller_x8_ASA_24m37s.gcode\",\"objects\":[[[186.0,185.0],[204.0,185.0],[204.0,203.0],[186.0,203.0]],[[166.0,185.0],[184.0,185.0],[184.0,203.0],[166.0,203.0]],[[174.0,174.4],[174.7,174.0],[195.3,174.0],[196.0,174.4],[196.0,182.7],[193.3,183.1],[181.3,183.1],[176.8,183.1],[174.0,182.7],[174.0,174.4]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -372,20 +372,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 96.41055555580733
+            "used_h": 96.82361111136956
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 96.41055555580733
+            "used_h": 96.82361111136956
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 96.41055555580733
+            "used_h": 96.82361111136956
           }
         },
-        "total_h": 96.41055555580733
+        "total_h": 96.82361111136956
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -507,7 +507,7 @@
         "heat_rate": 0.4540766477584839
       },
       "heater_bed": {
-        "heat_rate": 1.883579134941101
+        "heat_rate": 1.9557101726531982
       }
     }
   },
