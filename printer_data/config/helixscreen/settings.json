@@ -64,19 +64,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 121,
-        "phases": {
-          "BED_MESH": 38,
-          "CLEANING": 50,
-          "HOMING": 34,
-          "Z_TILT": 13
-        },
-        "temp_bucket": 1,
-        "timestamp": 1797095949,
-        "total": 612,
-        "window": 1
-      },
-      {
         "heating": 142,
         "phases": {
           "BED_MESH": 4,
@@ -256,14 +243,27 @@
         "timestamp": 1798286082,
         "total": 556,
         "window": 1
+      },
+      {
+        "heating": 140,
+        "phases": {
+          "BED_MESH": 24,
+          "CLEANING": 106,
+          "PURGING": 21,
+          "Z_TILT": 11
+        },
+        "temp_bucket": 1,
+        "timestamp": 1798294067,
+        "total": 676,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"ZeroG_astronaut_PLA_38m0s.gcode\",\"job_id\":\"000009\",\"object_height\":75.0,\"start_time\":1798285525.7404537}",
-        "outlines": "{\"filename\":\"ZeroG_astronaut_PLA_38m0s.gcode\",\"objects\":[[[164.3,170.2],[205.7,170.2],[205.7,206.8],[164.3,206.8]]]}"
+        "last_occupied": "{\"filename\":\"uchwyt na recznik do szafki 20mm (1)_PLA_2h57m.gcode\",\"job_id\":\"00000A\",\"object_height\":30.0,\"start_time\":1798293391.216039}",
+        "outlines": "{\"filename\":\"uchwyt na recznik do szafki 20mm (1)_PLA_2h57m.gcode\",\"objects\":[[[35.0,195.3],[35.2,194.8],[40.3,189.7],[40.8,189.5],[329.3,189.5],[329.7,189.7],[334.7,194.7],[335.0,195.3],[335.0,248.9],[334.5,250.1],[322.5,262.1],[321.3,262.6],[48.8,262.6],[47.5,262.1],[35.5,250.1],[35.0,248.9],[35.0,195.3]],[[35.0,120.2],[35.2,119.7],[40.3,114.6],[40.8,114.4],[329.3,114.4],[329.7,114.6],[334.7,119.6],[335.0,120.2],[335.0,173.8],[334.5,175.0],[322.5,187.0],[321.3,187.5],[48.8,187.5],[47.5,187.0],[35.5,175.0],[35.0,173.8],[35.0,120.2]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -372,20 +372,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 97.46694444471328
+            "used_h": 100.4922222225399
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 97.46694444471328
+            "used_h": 100.4922222225399
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 97.46694444471328
+            "used_h": 100.4922222225399
           }
         },
-        "total_h": 97.46694444471328
+        "total_h": 100.4922222225399
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -504,10 +504,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.4617880880832672
+        "heat_rate": 0.4547692537307739
       },
       "heater_bed": {
-        "heat_rate": 1.950804591178894
+        "heat_rate": 1.7001140117645264
       }
     }
   },
