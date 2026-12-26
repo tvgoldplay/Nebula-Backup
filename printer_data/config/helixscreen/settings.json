@@ -262,8 +262,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"[a]_idler_roller_x8_ASA_24m37s.gcode\",\"job_id\":\"000007\",\"object_height\":42.65,\"start_time\":1798110525.1706448}",
-        "outlines": "{\"filename\":\"[a]_idler_roller_x8_ASA_24m37s.gcode\",\"objects\":[[[186.0,185.0],[204.0,185.0],[204.0,203.0],[186.0,203.0]],[[166.0,185.0],[184.0,185.0],[184.0,203.0],[166.0,203.0]],[[174.0,174.4],[174.7,174.0],[195.3,174.0],[196.0,174.4],[196.0,182.7],[193.3,183.1],[181.3,183.1],[176.8,183.1],[174.0,182.7],[174.0,174.4]]]}"
+        "last_occupied": "{\"filename\":\"ZeroG_astronaut_PLA_34m17s.gcode\",\"job_id\":\"000008\",\"object_height\":75.0,\"start_time\":1798284909.403458}",
+        "outlines": "{\"filename\":\"ZeroG_astronaut_PLA_34m17s.gcode\",\"objects\":[[[164.3,170.2],[205.7,170.2],[205.7,206.8],[164.3,206.8]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
