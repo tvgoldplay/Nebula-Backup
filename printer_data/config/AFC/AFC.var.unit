@@ -138,7 +138,7 @@
             "multi_color_hexes": [],
             "color_mode": "",
             "filament_id": "",
-            "weight": 1000.0,
+            "weight": 999.7754051707615,
             "extruder_temp": null,
             "bed_temp": null,
             "runout_lane": null,
