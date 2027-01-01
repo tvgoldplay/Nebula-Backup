@@ -261,8 +261,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"disco-on-a-stick-xxl-2975-hole-spacing_ASA_51m41s.gcode\",\"job_id\":\"000010\",\"object_height\":21.4,\"start_time\":1798398880.5447288}",
-        "outlines": "{\"filename\":\"disco-on-a-stick-xxl-2975-hole-spacing_ASA_51m41s.gcode\",\"objects\":[[[38.0,305.4],[38.2,304.5],[38.8,303.7],[315.0,57.5],[315.9,57.0],[316.5,56.8],[317.0,56.9],[317.4,57.2],[329.8,71.1],[330.2,71.7],[330.3,72.4],[330.2,73.1],[329.6,73.9],[53.4,320.1],[52.5,320.6],[51.8,320.6],[51.2,320.4],[50.6,319.9],[38.2,306.1],[38.0,305.4]]]}"
+        "last_occupied": "{\"filename\":\"[option]_stealth_skirts_front_right_HEX_350_PLA_1h18m.gcode\",\"job_id\":\"000011\",\"object_height\":79.4,\"start_time\":1798580989.9112382}",
+        "outlines": "{\"filename\":\"[option]_stealth_skirts_front_right_HEX_350_PLA_1h18m.gcode\",\"objects\":[[[106.4,154.1],[199.6,154.1],[248.3,155.2],[263.6,187.5],[263.6,205.2],[248.3,221.6],[231.2,222.9],[144.8,222.9],[106.4,221.7],[106.4,154.1]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
