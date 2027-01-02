@@ -64,21 +64,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 150,
-        "phases": {
-          "BED_MESH": 17,
-          "CLEANING": 93,
-          "HOMING": 38,
-          "PURGING": 21,
-          "Z_TILT": 13
-        },
-        "skipped": [],
-        "temp_bucket": 1,
-        "timestamp": 1797251697,
-        "total": 695,
-        "window": 1
-      },
-      {
         "heating": 49,
         "phases": {
           "BED_MESH": 19,
@@ -255,14 +240,28 @@
         "timestamp": 1798399994,
         "total": 1114,
         "window": 1
+      },
+      {
+        "heating": 164,
+        "phases": {
+          "BED_MESH": 12,
+          "CLEANING": 85,
+          "HOMING": 34,
+          "PURGING": 56,
+          "Z_TILT": 14
+        },
+        "temp_bucket": 1,
+        "timestamp": 1798899302,
+        "total": 714,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"[option]_stealth_skirts_front_right_HEX_350_PLA_1h18m.gcode\",\"job_id\":\"000011\",\"object_height\":79.4,\"start_time\":1798580989.9112382}",
-        "outlines": "{\"filename\":\"[option]_stealth_skirts_front_right_HEX_350_PLA_1h18m.gcode\",\"objects\":[[[106.4,154.1],[199.6,154.1],[248.3,155.2],[263.6,187.5],[263.6,205.2],[248.3,221.6],[231.2,222.9],[144.8,222.9],[106.4,221.7],[106.4,154.1]]]}"
+        "last_occupied": "{\"filename\":\"zerog-space-lighthouse_PLA_33m5s.gcode\",\"job_id\":\"000012\",\"object_height\":58.8,\"start_time\":1798898588.5494246}",
+        "outlines": "{\"filename\":\"zerog-space-lighthouse_PLA_33m5s.gcode\",\"objects\":[[[154.7,184.3],[156.1,182.9],[175.7,174.3],[191.4,173.6],[208.8,174.8],[211.2,177.3],[215.3,194.4],[213.4,196.9],[209.9,200.1],[206.3,202.4],[202.2,203.2],[180.9,203.4],[175.2,202.2],[160.7,197.4],[156.1,195.2],[154.7,193.8],[154.7,184.3]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -371,20 +370,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 105.65250000040098
+            "used_h": 106.20916666707663
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 105.65250000040098
+            "used_h": 106.20916666707663
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 105.65250000040098
+            "used_h": 106.20916666707663
           }
         },
-        "total_h": 105.65250000040098
+        "total_h": 106.20916666707663
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -503,10 +502,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.4644816517829895
+        "heat_rate": 0.45978328585624695
       },
       "heater_bed": {
-        "heat_rate": 1.8342256546020508
+        "heat_rate": 1.542824387550354
       }
     }
   },
